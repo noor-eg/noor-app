@@ -1,44 +1,44 @@
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;./screenshots/noor_logo.png&quot; alt=&quot;شعار تطبيق نور&quot; width=&quot;120&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="./screenshots/noor_logo.png" alt="شعار تطبيق نور" width="120" />
+</p>
 
-&lt;h1 align=&quot;center&quot;&gt;نور (Noor)&lt;/h1&gt;
+<h1 align="center">نور (Noor)</h1>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;strong&gt;مصحف المدينة المنورة لأندرويد — حر ومفتوح المصدر، يعمل بدون إنترنت بالكامل&lt;/strong&gt;
-&lt;/p&gt;
+<p align="center">
+  <strong>مصحف المدينة المنورة لأندرويد — حر ومفتوح المصدر، يعمل بدون إنترنت بالكامل</strong>
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/noor-eg/noor-app/releases/latest&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/version-1.4.0-E2AF56?style=flat-square&quot; alt=&quot;الإصدار&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;./LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-GPL--3.0-2E7D32?style=flat-square&quot; alt=&quot;الرخصة&quot; /&gt;&lt;/a&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white&quot; alt=&quot;أندرويد&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/offline-100%25-1F6FB2?style=flat-square&quot; alt=&quot;بدون إنترنت&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/ads-none-success?style=flat-square&quot; alt=&quot;بدون إعلانات&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/permissions-0-success?style=flat-square&quot; alt=&quot;صفر أذونات&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://github.com/noor-eg/noor-app/releases/latest"><img src="https://img.shields.io/badge/version-1.4.0-E2AF56?style=flat-square" alt="الإصدار" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-2E7D32?style=flat-square" alt="الرخصة" /></a>
+  <img src="https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="أندرويد" />
+  <img src="https://img.shields.io/badge/offline-100%25-1F6FB2?style=flat-square" alt="بدون إنترنت" />
+  <img src="https://img.shields.io/badge/ads-none-success?style=flat-square" alt="بدون إعلانات" />
+  <img src="https://img.shields.io/badge/permissions-0-success?style=flat-square" alt="صفر أذونات" />
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  تطبيق قرآن كريم بسيط وسريع لأجهزة أندرويد يعرض صفحات &lt;strong&gt;مصحف المدينة المنورة&lt;/strong&gt; (604 صفحة) بجودتها الأصلية ووضع ليلي مريح وبحث فوري، مع التزام كامل بالخصوصية والعمل بدون إنترنت منذ اللحظة الأولى.
-&lt;/p&gt;
+<p align="center">
+  تطبيق قرآن كريم بسيط وسريع لأجهزة أندرويد يعرض صفحات <strong>مصحف المدينة المنورة</strong> (604 صفحة) بجودتها الأصلية ووضع ليلي مريح وبحث فوري، مع التزام كامل بالخصوصية والعمل بدون إنترنت منذ اللحظة الأولى.
+</p>
 
 ---
 
 ## لقطات الشاشة
 
-&lt;table align=&quot;center&quot;&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_1.png&quot; alt=&quot;لقطة شاشة 1&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_2.png&quot; alt=&quot;لقطة شاشة 2&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_3.png&quot; alt=&quot;لقطة شاشة 3&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_4.png&quot; alt=&quot;لقطة شاشة 4&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_5.png&quot; alt=&quot;لقطة شاشة 5&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_6.png&quot; alt=&quot;لقطة شاشة 6&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_7.png&quot; alt=&quot;لقطة شاشة 7&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_8.png&quot; alt=&quot;لقطة شاشة 8&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+<table align="center">
+  <tr>
+    <td align="center"><img src="./screenshots/Screenshot_1.png" alt="لقطة شاشة 1" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_2.png" alt="لقطة شاشة 2" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_3.png" alt="لقطة شاشة 3" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_4.png" alt="لقطة شاشة 4" width="200" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./screenshots/Screenshot_5.png" alt="لقطة شاشة 5" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_6.png" alt="لقطة شاشة 6" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_7.png" alt="لقطة شاشة 7" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_8.png" alt="لقطة شاشة 8" width="200" /></td>
+  </tr>
+</table>
 
 ---
 
