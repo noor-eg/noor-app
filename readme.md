@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="https://github.com/noor-eg/noor-app/releases/download/v1.4.0/app-release.apk">
-    <img src="https://censorship.no/img/github-badge.png" alt="Get it on GitHub" height="75" />
+    <img src="https://img.shields.io/badge/Get_it_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Get it on GitHub" height="45" />
   </a>
 </p>
 
@@ -99,7 +99,7 @@
     <img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it at IzzyOnDroid" height="70" />
   </a>
   <a href="https://github.com/quran/quran_android/releases">
-    <img src="https://censorship.no/img/github-badge.png" alt="Get it on GitHub" height="70" />
+    <img src="https://img.shields.io/badge/Get_it_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Get it on GitHub" height="45" />
   </a>
 </p>
 
