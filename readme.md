@@ -1,25 +1,25 @@
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;./screenshots/noor_logo.png&quot; alt=&quot;شعار تطبيق نور&quot; width=&quot;120&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="./screenshots/noor_logo.png" alt="شعار تطبيق نور" width="120" />
+</p>
 
-&lt;h1 align=&quot;center&quot;&gt;نور (Noor)&lt;/h1&gt;
+<h1 align="center">نور (Noor)</h1>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;strong&gt;مصحف المدينة المنورة لأندرويد — حر ومفتوح المصدر، يعمل بدون إنترنت بالكامل&lt;/strong&gt;
-&lt;/p&gt;
+<p align="center">
+  <strong>مصحف المدينة المنورة لأندرويد — حر ومفتوح المصدر، يعمل بدون إنترنت بالكامل</strong>
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/noor-eg/noor-app/releases/latest&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/version-1.4.0-E2AF56?style=flat-square&quot; alt=&quot;الإصدار&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;./LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-GPL--3.0-2E7D32?style=flat-square&quot; alt=&quot;الرخصة&quot; /&gt;&lt;/a&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=white&quot; alt=&quot;أندرويد&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/offline-100%25-1F6FB2?style=flat-square&quot; alt=&quot;بدون إنترنت&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/ads-none-success?style=flat-square&quot; alt=&quot;بدون إعلانات&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/permissions-0-success?style=flat-square&quot; alt=&quot;صفر أذونات&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://github.com/noor-eg/noor-app/releases/latest"><img src="https://img.shields.io/badge/version-1.4.0-E2AF56?style=flat-square" alt="الإصدار" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-2E7D32?style=flat-square" alt="الرخصة" /></a>
+  <img src="https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="أندرويد" />
+  <img src="https://img.shields.io/badge/offline-100%25-1F6FB2?style=flat-square" alt="بدون إنترنت" />
+  <img src="https://img.shields.io/badge/ads-none-success?style=flat-square" alt="بدون إعلانات" />
+  <img src="https://img.shields.io/badge/permissions-0-success?style=flat-square" alt="صفر أذونات" />
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  تطبيق قرآن كريم بسيط وسريع لأجهزة أندرويد يعرض صفحات &lt;strong&gt;مصحف المدينة المنورة&lt;/strong&gt; (604 صفحة) بجودتها الأصلية ووضع ليلي مريح وبحث فوري، مع التزام كامل بالخصوصية والعمل بدون إنترنت منذ اللحظة الأولى.
-&lt;/p&gt;
+<p align="center">
+  تطبيق قرآن كريم بسيط وسريع لأجهزة أندرويد يعرض صفحات <strong>مصحف المدينة المنورة</strong> (604 صفحة) بجودتها الأصلية ووضع ليلي مريح وبحث فوري، مع التزام كامل بالخصوصية والعمل بدون إنترنت منذ اللحظة الأولى.
+</p>
 
 ---
 
@@ -27,36 +27,36 @@
 
 يمكنك تحميل أحدث نسخة رسمية موقّعة من تطبيق **نور** بصيغة `APK` مباشرةً من صفحة الإصدارات على GitHub:
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/noor-eg/noor-app/releases/download/v1.4.0/app-release.apk&quot;&gt;
-    &lt;img src=&quot;https://censorship.no/img/github-badge.png&quot; alt=&quot;Get it on GitHub&quot; height=&quot;75&quot; /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://github.com/noor-eg/noor-app/releases/download/v1.4.0/app-release.apk">
+    <img src="https://censorship.no/img/github-badge.png" alt="Get it on GitHub" height="75" />
+  </a>
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/noor-eg/noor-app/releases/download/v1.4.0/app-release.apk&quot;&gt;&lt;strong&gt;تحميل مباشر — الإصدار v1.4.0 (APK)&lt;/strong&gt;&lt;/a&gt;
-  &amp;nbsp;|&amp;nbsp;
-  &lt;a href=&quot;https://github.com/noor-eg/noor-app/releases&quot;&gt;جميع الإصدارات وملف بصمات SHA-256&lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://github.com/noor-eg/noor-app/releases/download/v1.4.0/app-release.apk"><strong>تحميل مباشر — الإصدار v1.4.0 (APK)</strong></a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/noor-eg/noor-app/releases">جميع الإصدارات وملف بصمات SHA-256</a>
+</p>
 
 ---
 
 ## لقطات الشاشة
 
-&lt;table align=&quot;center&quot;&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_1.png&quot; alt=&quot;لقطة شاشة 1&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_2.png&quot; alt=&quot;لقطة شاشة 2&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_3.png&quot; alt=&quot;لقطة شاشة 3&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_4.png&quot; alt=&quot;لقطة شاشة 4&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_5.png&quot; alt=&quot;لقطة شاشة 5&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_6.png&quot; alt=&quot;لقطة شاشة 6&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_7.png&quot; alt=&quot;لقطة شاشة 7&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;./screenshots/Screenshot_8.png&quot; alt=&quot;لقطة شاشة 8&quot; width=&quot;200&quot; /&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+<table align="center">
+  <tr>
+    <td align="center"><img src="./screenshots/Screenshot_1.png" alt="لقطة شاشة 1" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_2.png" alt="لقطة شاشة 2" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_3.png" alt="لقطة شاشة 3" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_4.png" alt="لقطة شاشة 4" width="200" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./screenshots/Screenshot_5.png" alt="لقطة شاشة 5" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_6.png" alt="لقطة شاشة 6" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_7.png" alt="لقطة شاشة 7" width="200" /></td>
+    <td align="center"><img src="./screenshots/Screenshot_8.png" alt="لقطة شاشة 8" width="200" /></td>
+  </tr>
+</table>
 
 ---
 
@@ -89,23 +89,23 @@
 ## هل تبحث عن تطبيق شامل؟ (Quran.com)
 
 صُمِّم تطبيق **نور** ليكون خفيفاً، سريعاً، ومخصّصاً للقراءة الصافية بدون إنترنت أو أذونات.  
-أما إذا كنت ترغب في تطبيق قرآن كريم **شامل** يوفّر مزايا إضافية مثل: **التلاوات الصوتية المتصلة بأصوات أشهر القراء، التفاسير المتعددة، الترجمات بأكثر من 20 لغة، وتظليل الآيات مع التلاوة**، فنوصيك باستخدام التطبيق الرسمي مفتوح المصدر **[Quran.com (Quran for Android)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fquran%2Fquran_android)**:
+أما إذا كنت ترغب في تطبيق قرآن كريم **شامل** يوفّر مزايا إضافية مثل: **التلاوات الصوتية المتصلة بأصوات أشهر القراء، التفاسير المتعددة، الترجمات بأكثر من 20 لغة، وتظليل الآيات مع التلاوة**، فنوصيك باستخدام التطبيق الرسمي مفتوح المصدر **[Quran.com (Quran for Android)](https://github.com/quran/quran_android)**:
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://play.google.com/store/apps/details?id=com.quran.labs.androidquran&quot;&gt;
-    &lt;img src=&quot;https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png&quot; alt=&quot;Get it on Google Play&quot; height=&quot;70&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://apt.izzysoft.de/packages/com.quran.labs.androidquran&quot;&gt;
-    &lt;img src=&quot;https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png&quot; alt=&quot;Get it at IzzyOnDroid&quot; height=&quot;70&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://github.com/quran/quran_android/releases&quot;&gt;
-    &lt;img src=&quot;https://censorship.no/img/github-badge.png&quot; alt=&quot;Get it on GitHub&quot; height=&quot;70&quot; /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.quran.labs.androidquran">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="70" />
+  </a>
+  <a href="https://apt.izzysoft.de/packages/com.quran.labs.androidquran">
+    <img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it at IzzyOnDroid" height="70" />
+  </a>
+  <a href="https://github.com/quran/quran_android/releases">
+    <img src="https://censorship.no/img/github-badge.png" alt="Get it on GitHub" height="70" />
+  </a>
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;sub&gt;متوفر أيضاً لأجهزة iPhone و iPad عبر &lt;a href=&quot;https://apps.apple.com/us/app/quran-by-quran-com-%D9%82%D8%B1%D8%A2%D9%86/id1118663303&quot;&gt;App Store&lt;/a&gt;.&lt;/sub&gt;
-&lt;/p&gt;
+<p align="center">
+  <sub>متوفر أيضاً لأجهزة iPhone و iPad عبر <a href="https://apps.apple.com/us/app/quran-by-quran-com-%D9%82%D8%B1%D8%A2%D9%86/id1118663303">App Store</a>.</sub>
+</p>
 
 ---
 
@@ -212,38 +212,38 @@ python3 scripts/prepare_assets.py
 - **طلب ميزة جديدة** ترغب في إضافتها في الإصدارات القادمة.
 - أي **استفسارات عامة** أو ملاحظات حول المشروع والخصوصية.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;mailto:contact.noorapp@proton.me&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Email-contact.noorapp%40proton.me-6D4AFF?style=for-the-badge&amp;logo=protonmail&amp;logoColor=white&quot; alt=&quot;البريد الإلكتروني&quot; /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="mailto:contact.noorapp@proton.me">
+    <img src="https://img.shields.io/badge/Email-contact.noorapp%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="البريد الإلكتروني" />
+  </a>
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  كما يمكنك فتح تذكرة مباشرة عبر &lt;a href=&quot;https://github.com/noor-eg/noor-app/issues&quot;&gt;صفحة Issues على GitHub&lt;/a&gt;.
-&lt;/p&gt;
+<p align="center">
+  كما يمكنك فتح تذكرة مباشرة عبر <a href="https://github.com/noor-eg/noor-app/issues">صفحة Issues على GitHub</a>.
+</p>
 
 ---
 
 ## المطور
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot;&gt;
-      &lt;br /&gt;
-      &lt;strong&gt;محمد رمضان محمد&lt;/strong&gt;&lt;br /&gt;
-      &lt;sub&gt;مطوّر تطبيق نور (Noor)&lt;/sub&gt;
-      &lt;br /&gt;&lt;br /&gt;
-      &lt;a href=&quot;https://github.com/noor-eg/noor-app&quot;&gt;
-        &lt;img src=&quot;https://img.shields.io/badge/GitHub-noor--eg%2Fnoor--app-181717?style=flat-square&amp;logo=github&amp;logoColor=white&quot; alt=&quot;مستودع المشروع&quot; /&gt;
-      &lt;/a&gt;
-      &lt;br /&gt;&lt;br /&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+<table>
+  <tr>
+    <td align="center">
+      <br />
+      <strong>محمد رمضان محمد</strong><br />
+      <sub>مطوّر تطبيق نور (Noor)</sub>
+      <br /><br />
+      <a href="https://github.com/noor-eg/noor-app">
+        <img src="https://img.shields.io/badge/GitHub-noor--eg%2Fnoor--app-181717?style=flat-square&logo=github&logoColor=white" alt="مستودع المشروع" />
+      </a>
+      <br /><br />
+    </td>
+  </tr>
+</table>
 
-&lt;/div&gt;
+</div>
 
 ---
 
