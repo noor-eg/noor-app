@@ -230,14 +230,34 @@ python3 scripts/prepare_assets.py
 
 <table>
   <tr>
-    <td align="center">
+    <td align="center" width="520">
       <br />
-      <strong>محمد رمضان محمد</strong><br />
-      <sub>مطوّر تطبيق نور (Noor)</sub>
-      <br /><br />
-      <a href="https://github.com/noor-eg/noor-app">
-        <img src="https://img.shields.io/badge/GitHub-noor--eg%2Fnoor--app-181717?style=flat-square&logo=github&logoColor=white" alt="مستودع المشروع" />
-      </a>
+      <img src="./screenshots/Screenshot_9.png" alt="محمد رمضان محمد — مطوّر تطبيق نور" width="135" height="135" />
+      <br />
+      <h3>محمد رمضان محمد</h3>
+      <p>
+        <strong>مطوّر تطبيق نور (Noor)</strong><br />
+        <sub>تطوير تطبيقات أندرويد حرة ومفتوحة المصدر بتركيز على البساطة والخصوصية التامة</sub>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+        <img src="https://img.shields.io/badge/Open%20Source-E2AF56?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
+      </p>
+      <p>
+        <a href="https://github.com/noor-eg/noor-app">
+          <img src="https://img.shields.io/badge/GitHub-noor--eg%2Fnoor--app-181717?style=for-the-badge&logo=github&logoColor=white" alt="مستودع المشروع" />
+        </a>
+        &nbsp;
+        <a href="mailto:contact.noorapp@proton.me">
+          <img src="https://img.shields.io/badge/Email-تواصل%20معي-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="البريد الإلكتروني" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/noor-eg/noor-app/issues">
+          <img src="https://img.shields.io/badge/Issues-اقتراح%20أو%20بلاغ-2E7D32?style=for-the-badge&logo=github&logoColor=white" alt="صفحة Issues" />
+        </a>
+      </p>
+      <sub>شكراً لاستخدامك تطبيق نور — لا تنسَ دعم المستودع بنجمة ⭐ على GitHub إن أعجبك التطبيق.</sub>
       <br /><br />
     </td>
   </tr>
