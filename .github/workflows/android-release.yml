@@ -1,0 +1,118 @@
+name: Android Release Build
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-release-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-release:
+    name: Build Signed Release APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v6
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: '8.10.2'
+          cache-read-only: false
+
+      - name: Cache original Quran assets
+        uses: actions/cache@v4
+        with:
+          path: app/src/main/assets
+          key: quran-assets-png-original-${{ hashFiles('scripts/prepare_assets.py') }}
+
+      - name: Download original Quran assets (PNG)
+        env:
+          WORKERS: '8'
+        run: |
+          python3 scripts/prepare_assets.py
+
+      - name: Decode release signing keystore
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -z "$RELEASE_KEYSTORE_BASE64" ] || [ -z "$KEYSTORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "::error::Missing signing secrets. Add RELEASE_KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, and KEY_PASSWORD in Repository Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+          KS_FILE="$RUNNER_TEMP/noor-release.jks"
+          printf '%s' "$RELEASE_KEYSTORE_BASE64" | base64 --decode > "$KS_FILE"
+          chmod 600 "$KS_FILE"
+          echo "KEYSTORE_PATH=$KS_FILE" >> "$GITHUB_ENV"
+
+      - name: Build Release APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -f "./gradlew" ]; then
+            chmod +x ./gradlew
+            ./gradlew --no-daemon -PskipPrepareAssets=true assembleRelease
+          else
+            gradle --no-daemon -PskipPrepareAssets=true assembleRelease
+          fi
+
+      - name: Generate SHA-256 checksum
+        run: |
+          mkdir -p "$RUNNER_TEMP/release-assets"
+          cp app/build/outputs/apk/release/*.apk "$RUNNER_TEMP/release-assets/"
+          cd "$RUNNER_TEMP/release-assets"
+          sha256sum *.apk > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Report final artifact sizes
+        run: |
+          ls -lh "$RUNNER_TEMP/release-assets/"
+
+      - name: Clean up signing keystore
+        if: always()
+        run: |
+          rm -f "$RUNNER_TEMP/noor-release.jks"
+
+      - name: Upload Release Artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: noor-android-release
+          path: ${{ runner.temp }}/release-assets/*
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publish GitHub Release on version tags
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            "$RUNNER_TEMP/release-assets/"* \
+            --title "Noor ${GITHUB_REF_NAME}" \
+            --generate-notes
